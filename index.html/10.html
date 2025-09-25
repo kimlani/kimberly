@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video en HTML - Tutorial Básico</title>
+</head>
+<body>
+    <center>
+    <h1>Video en HTML</h1>
+    </center>
+           <a href="index.html">Sabana HTML</a> 
+    <p>Aprende a utilizar el elemento &lt;video&gt; de HTML5 y cómo incrustar videos de YouTube</p>
+    
+    <h2>Introducción al Elemento &lt;video&gt;</h2>
+    <p>El elemento &lt;video&gt; de HTML5 permite incrustar contenido de video directamente en una página web sin necesidad de plugins externos.</p>
+    
+    <h3>Ejemplo de Video de YouTube</h3>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/DFqJuGfQ2Ho?si=dyKWko4Mq4i35hoo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
+        gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>Este es un ejemplo de video incrustado desde YouTube usando un &lt;iframe&gt;.</p>
+    
+    <h2>Sintaxis del Elemento &lt;video&gt;</h2>
+    <p>La sintaxis básica del elemento &lt;video&gt; es la siguiente:</p>
+    <pre>
+&lt;video controls width="640" height="360"&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    &lt;source src="video.webm" type="video/webm"&gt;
+    Tu navegador no soporta el elemento de video.
+&lt;/video&gt;
+    </pre>
+    
+    <h2>Atributos Principales</h2>
+    <ul>
+        <li><strong>src</strong>: Especifica la URL del archivo de video.</li>
+        <li><strong>controls</strong>: Muestra los controles de reproducción.</li>
+        <li><strong>autoplay</strong>: El video comienza a reproducirse automáticamente.</li>
+        <li><strong>loop</strong>: El video se reproduce en bucle.</li>
+        <li><strong>muted</strong>: El video se reproduce sin sonido.</li>
+        <li><strong>poster</strong>: Especifica una imagen que se muestra mientras el video se carga.</li>
+        <li><strong>width y height</strong>: Establecen las dimensiones del reproductor.</li>
+    </ul>
+    
+    <h2>Formatos de Video Soportados</h2>
+    <p>Los navegadores modernos soportan varios formatos de video:</p>
+    <ul>
+        <li><strong>MP4 (H.264)</strong>: Ampliamente compatible.</li>
+        <li><strong>WebM</strong>: Formato de código abierto.</li>
+        <li><strong>Ogg/Theora</strong>: Alternativa de código abierto.</li>
+    </ul>
+    
+     </video><br>
+    <video width="350px" height="250px" controls> 
+        <source src="video.mp4" type="video/mp4">
+    </footer>
+     
+</body>
+</html>

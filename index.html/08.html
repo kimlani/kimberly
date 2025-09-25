@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios HTML - Guía y Ejemplos</title>
+</head>
+<body>
+    <center>
+    <h1>Formularios HTML</h1>
+    </center>
+    <h2>¿Qué es un formulario HTML?</h2>
+    <p>Un formulario HTML es una sección de un documento que contiene controles como campos de texto, casillas de verificación, botones de opción, botones de envío, etc. Los formularios se utilizan para recoger información del usuario.</p>
+    
+    <h2>Elemento &lt;form&gt;</h2>
+    <p>El elemento &lt;form&gt; define un formulario y es un contenedor para diferentes tipos de elementos de entrada.</p>
+    
+    <h3>Atributos importantes del elemento &lt;form&gt;:</h3>
+    <ul>
+        <li><strong>action</strong>: Especifica dónde enviar los datos del formulario cuando se envía.</li>
+        <li><strong>method</strong>: Especifica el método HTTP a usar al enviar los datos (GET o POST).</li>
+        <li><strong>target</strong>: Especifica dónde mostrar la respuesta después de enviar el formulario.</li>
+    </ul>
+    
+    <h2>Elementos de entrada comunes</h2>
+    
+    <h3>1. Campo de texto (&lt;input type="text"&gt;)</h3>
+    <p>Se utiliza para entrada de texto de una sola línea.</p>
+    <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+    </form>
+    
+    <h3>2. Campo de contraseña (&lt;input type="password"&gt;)</h3>
+    <p>Los caracteres se muestran como asteriscos o puntos.</p>
+    <form>
+        <label for="contraseña">Contraseña:</label>
+        <input type="password" id="contraseña" name="contraseña">
+    </form>
+    
+    <h3>3. Botón de envío (&lt;input type="submit"&gt;)</h3>
+    <p>Envía los datos del formulario.</p>
+    <form>
+        <input type="submit" value="Enviar">
+    </form>
+    
+    <h3>4. Botón de restablecimiento (&lt;input type="reset"&gt;)</h3>
+    <p>Restablece todos los valores del formulario a sus valores predeterminados.</p>
+    <form>
+        <input type="reset" value="Restablecer">
+    </form>
+    
+    <h3>5. Casilla de verificación (&lt;input type="checkbox"&gt;)</h3>
+    <p>Permite seleccionar cero o más opciones de un conjunto limitado de opciones.</p>
+    <form>
+        <input type="checkbox" id="vehiculo1" name="vehiculo1" value="Bicicleta">
+        <label for="vehiculo1">Tengo una bicicleta</label><br>
+        <input type="checkbox" id="vehiculo2" name="vehiculo2" value="Coche">
+        <label for="vehiculo2">Tengo un coche</label><br>
+        <input type="checkbox" id="vehiculo3" name="vehiculo3" value="Barco">
+        <label for="vehiculo3">Tengo un barco</label>
+    </form>
+    
+    <h3>6. Botones de opción (&lt;input type="radio"&gt;)</h3>
+    <p>Permite seleccionar una única opción de un conjunto limitado de opciones.</p>
+    <form>
+        <input type="radio" id="masculino" name="genero" value="masculino">
+        <label for="masculino">Masculino</label><br>
+        <input type="radio" id="femenino" name="genero" value="femenino">
+        <label for="femenino">Femenino</label><br>
+        <input type="radio" id="otro" name="genero" value="otro">
+        <label for="otro">Otro</label>
+    </form>
+    
+    <h3>7. Campo de correo electrónico (&lt;input type="email"&gt;)</h3>
+    <p>Se utiliza para direcciones de correo electrónico. Valida automáticamente el formato.</p>
+    <form>
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email">
+    </form>
+    
+    <h3>8. Campo numérico (&lt;input type="number"&gt;)</h3>
+    <p>Se utiliza para entrada numérica. Puede incluir restricciones de rango.</p>
+    <form>
+        <label for="cantidad">Cantidad (entre 1 y 5):</label>
+        <input type="number" id="cantidad" name="cantidad" min="1" max="5">
+    </form>
+    
+    <h3>9. Control deslizante (&lt;input type="range"&gt;)</h3>
+    <p>Define un control para ingresar un número cuyo valor exacto no es importante.</p>
+    <form>
+        <label for="volumen">Volumen:</label>
+        <input type="range" id="volumen" name="volumen" min="0" max="100">
+    </form>
+    
+    <h3>10. Selector de fecha (&lt;input type="date"&gt;)</h3>
+    <p>Se utiliza para seleccionar una fecha.</p>
+    <form>
+        <label for="cumpleaños">Cumpleaños:</label>
+        <input type="date" id="cumpleaños" name="cumpleaños">
+    </form>
+    
+    <h3>11. Selector de color (&lt;input type="color"&gt;)</h3>
+    <p>Se utiliza para seleccionar un color.</p>
+    <form>
+        <label for="colorfavorito">Color favorito:</label>
+        <input type="color" id="colorfavorito" name="colorfavorito">
+    </form>
+    
+    <h3>12. Campo de búsqueda (&lt;input type="search"&gt;)</h3>
+    <p>Se utiliza para campos de búsqueda.</p>
+    <form>
+        <label for="busqueda">Buscar:</label>
+        <input type="search" id="busqueda" name="busqueda">
+    </form>
+    
+    <h3>13. Área de texto (&lt;textarea&gt;)</h3>
+    <p>Define un campo de entrada de texto multilínea.</p>
+    <form>
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="4" cols="50"></textarea>
+    </form>
+    
+    <h3>14. Lista desplegable (&lt;select&gt;)</h3>
+    <p>Define una lista desplegable.</p>
+    <form>
+        <label for="coches">Elige un coche:</label>
+        <select id="coches" name="coches">
+            <option value="volvo">Volvo</option>
+            <option value="saab">Saab</option>
+            <option value="fiat">Fiat</option>
+            <option value="audi">Audi</option>
+        </select>
+    </form>
+    
+    <h3>15. Botón (&lt;button&gt;)</h3>
+    <p>Define un botón en el que se puede hacer clic.</p>
+    <form>
+        <button type="button" onclick="alert('¡Hola!')">Haz clic aquí</button>
+    </form>
+    
+    <h2>Atributos importantes de los elementos de entrada</h2>
+    
+    <h3>Atributo "name"</h3>
+    <p>Cada campo de entrada debe tener un atributo "name" para ser enviado. Si se omite, los datos de ese campo no se enviarán.</p>
+    
+    <h3>Atributo "value"</h3>
+    <p>Especifica el valor inicial de un campo de entrada.</p>
+    
+    <h3>Atributo "placeholder"</h3>
+    <p>Especifica una sugerencia breve que describe el valor esperado de un campo de entrada.</p>
+    
+    <h3>Atributo "required"</h3>
+    <p>Especifica que un campo de entrada debe completarse antes de enviar el formulario.</p>
+    
+    <h3>Atributo "disabled"</h3>
+    <p>Especifica que un campo de entrada debe estar deshabilitado.</p>
+    
+    <h3>Atributo "readonly"</h3>
+    <p>Especifica que un campo de entrada es de solo lectura.</p>
+    
+    <h2>Ejemplo de formulario completo</h2>
+    
+    <form action="/procesar.php" method="post">
+        <fieldset>
+            <legend>Información personal:</legend>
+            <label for="nombre_completo">Nombre completo:</label><br>
+            <input type="text" id="nombre_completo" name="nombre_completo" required><br><br>
+            
+            <label for="email_personal">Correo electrónico:</label><br>
+            <input type="email" id="email_personal" name="email_personal" required><br><br>
+            
+            <label for="fecha_nacimiento">Fecha de nacimiento:</label><br>
+            <input type="date" id="fecha_nacimiento" name="fecha_nacimiento"><br><br>
+            
+            <label>Género:</label><br>
+            <input type="radio" id="genero_m" name="genero" value="masculino">
+            <label for="genero_m">Masculino</label><br>
+            <input type="radio" id="genero_f" name="genero" value="femenino">
+            <label for="genero_f">Femenino</label><br>
+            <input type="radio" id="genero_o" name="genero" value="otro">
+            <label for="genero_o">Otro</label><br><br>
+            
+            <label for="pais">País:</label><br>
+            <select id="pais" name="pais">
+                <option value="es">España</option>
+                <option value="mx">México</option>
+                <option value="ar">Argentina</option>
+                <option value="co">Colombia</option>
+                <option value="otro">Otro</option>
+            </select><br><br>
+            
+            <label for="comentarios">Comentarios:</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Escribe tus comentarios aquí..."></textarea><br><br>
+            
+            <input type="checkbox" id="terminos" name="terminos" required>
+            <label for="terminos">Acepto los términos y condiciones</label><br><br>
+            
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpiar">
+        </fieldset>
+    </form>
+   <a href="index.html">Sabana HTML</a> 
+</body>
+</html>

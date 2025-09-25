@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elemento de Audio HTML</title>
+</head>
+<body>
+    <center>
+    <h1> Audio HTML</h1>
+    </center>
+    <h2>¿Qué es el elemento &lt;audio&gt;?</h2>
+    <p>El elemento &lt;audio&gt; de HTML5 permite insertar contenido de audio directamente en una página web sin necesidad de plugins externos como Flash.</p>
+    
+    <h2>Sintaxis básica</h2>
+    <pre>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+  Tu navegador no soporta el elemento de audio.
+&lt;/audio&gt;</pre>
+    
+    <h2>Atributos importantes</h2>
+    <ul>
+        <li><strong>controls</strong>: Muestra los controles de reproducción (play, pausa, volumen)</li>
+        <li><strong>autoplay</strong>: Inicia la reproducción automáticamente</li>
+        <li><strong>loop</strong>: Reproduce el audio en bucle</li>
+        <li><strong>muted</strong>: Silencia el audio por defecto</li>
+        <li><strong>preload</strong>: Especifica cómo cargar el audio (none, metadata, auto)</li>
+    </ul>
+    
+    <h2>Formatos de audio soportados</h2>
+    <p>Los navegadores modernos soportan varios formatos de audio:</p>
+    <ul>
+        <li>MP3 (audio/mpeg)</li>
+        <li>WAV (audio/wav)</li>
+        <li>OGG (audio/ogg)</li>
+    </ul>
+    
+    <h2>Ejemplo práctico</h2>
+    <p>A continuación tienes un reproductor de audio funcional:</p>
+    
+    <audio controls>
+        <source src="holi.unknown" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+    
+    <h2>Código del ejemplo</h2>
+    <pre>&lt;audio controls&gt;
+  &lt;source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg"&gt;
+  Tu navegador no soporta el elemento de audio.
+&lt;/audio&gt;</pre>
+    
+    <h2>Múltiples fuentes de audio</h2>
+    <p>Puedes proporcionar múltiples fuentes para mayor compatibilidad con navegadores:</p>
+    <pre>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+  &lt;source src="audio.ogg" type="audio/ogg"&gt;
+  &lt;source src="audio.wav" type="audio/wav"&gt;
+  Tu navegador no soporta el elemento de audio.
+&lt;/audio&gt;</pre>
+    
+    <footer>
+   <a href="index.html">Sabana HTML</a> 
+    </footer>
+</body>
+</html>

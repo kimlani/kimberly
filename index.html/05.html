@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas en HTML</title>
+</head>
+<body>
+    <center>
+    <h1>Tipos de Listas en HTML</h1>
+    </center>
+    
+    <p>HTML ofrece tres tipos principales de listas para organizar contenido:</p>
+    
+    <h2>Listas Ordenadas (ol)</h2>
+    <p>Se utilizan cuando el orden de los elementos es importante. Se muestran con números, letras o números romanos.</p>
+    
+    <h3>Ejemplo de código:</h3>
+    <pre>
+&lt;ol&gt;
+    &lt;li&gt;Primer elemento&lt;/li&gt;
+    &lt;li&gt;Segundo elemento&lt;/li&gt;
+    &lt;li&gt;Tercer elemento&lt;/li&gt;
+&lt;/ol&gt;
+    </pre>
+    
+    <h3>Resultado:</h3>
+    <ol>
+        <li>Primer elemento</li>
+        <li>Segundo elemento</li>
+        <li>Tercer elemento</li>
+    </ol>
+    
+    <h2>Listas No Ordenadas (ul)</h2>
+    <p>Se utilizan cuando el orden de los elementos no es importante. Se muestran con viñetas.</p>
+    
+    <h3>Ejemplo de código:</h3>
+    <pre>
+&lt;ul&gt;
+    &lt;li&gt;Elemento de lista&lt;/li&gt;
+    &lt;li&gt;Otro elemento&lt;/li&gt;
+    &lt;li&gt;Más elementos&lt;/li&gt;
+&lt;/ul&gt;
+    </pre>
+    
+    <h3>Resultado:</h3>
+    <ul>
+        <li>Elemento de lista</li>
+        <li>Otro elemento</li>
+        <li>Más elementos</li>
+    </ul>
+    
+    <h2>Listas de Definición (dl)</h2>
+    <p>Se utilizan para listas de términos y sus definiciones, como en un glosario.</p>
+    
+    <h3>Ejemplo de código:</h3>
+    <pre>
+&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;Lenguaje de marcado para crear páginas web&lt;/dd&gt;
+    
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Lenguaje para dar estilo a las páginas web&lt;/dd&gt;
+    
+    &lt;dt&gt;JavaScript&lt;/dt&gt;
+    &lt;dd&gt;Lenguaje de programación para interactividad web&lt;/dd&gt;
+&lt;/dl&gt;
+    </pre>
+    
+    <h3>Resultado:</h3>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Lenguaje de marcado para crear páginas web</dd>
+        
+        <dt>CSS</dt>
+        <dd>Lenguaje para dar estilo a las páginas web</dd>
+        
+        <dt>JavaScript</dt>
+        <dd>Lenguaje de programación para interactividad web</dd>
+    </dl>
+    
+    <h2>Listas Anidadas</h2>
+    <p>Es posible anidar listas dentro de otras listas para crear estructuras jerárquicas.</p>
+    
+    <h3>Ejemplo:</h3>
+    <ul>
+        <li>Primer nivel
+            <ul>
+                <li>Segundo nivel</li>
+                <li>Otro elemento del segundo nivel
+                    <ol>
+                        <li>Tercer nivel (ordenado)</li>
+                        <li>Otro elemento</li>
+                    </ol>
+                </li>
+            </ul>
+        </li>
+        <li>De vuelta al primer nivel</li>
+    </ul>
+    
+    <h2>Atributos Importantes</h2>
+    <ul>
+        <li><strong>type:</strong> Define el tipo de viñeta o numeración (1, A, a, I, i para ol; disc, circle, square para ul)</li>
+        <li><strong>start:</strong> Especifica el valor inicial de una lista ordenada</li>
+        <li><strong>reversed:</strong> Invierte el orden de numeración en listas ordenadas</li>
+    </ul>
+    
+    <footer>
+            <img src="https://tutobasico.com/wp-content/uploads/2018/10/listasHtml.jpg" alt="" width="100" height="100">> 
+    </footer>
+     <a href="index.html">Sabana HTML</a>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guía sobre Hipervínculos en HTML</title>
+</head>
+<body>
+<center>
+    <h1>Hipervínculos en HTML</h1>
+</center>
+    <p>El elemento más importante de una página web es el <strong>hipervínculo</strong> (o enlace). Gracias a ellos, es posible enlazar documentos entre sí, permitiendo al usuario navegar por la web de manera no lineal, lo que diferencia una página web de las páginas secuenciales de un libro [citation:8].</p>
+
+    <h2>Anatomía de un Enlace</h2>
+
+    <p>Un enlace básico se crea con la etiqueta <code>&lt;a&gt;</code> (llamada <em>elemento ancla</em>) y el atributo <code>href</code> (que significa <em>Hypertext Reference</em>) [citation:1][citation:9]. La sintaxis es la siguiente:</p>
+
+    <pre><code>&lt;a href="https://www.ejemplo.com"&gt;Texto visible del enlace&lt;/a&gt;</code></pre>
+
+    <p>Donde:
+    <ul>
+        <li><code>href</code>: Define la dirección URL a la que se dirigirá el usuario al hacer clic [citation:10].</li>
+        <li><strong>Texto ancla</strong>: Es el texto visible y clickable por el usuario [citation:8].</li>
+    </ul>
+    </p>
+
+    <h2>Tipos de URLs</h2>
+    <ul>
+        <li><strong>URL absoluta</strong>: Contiene la dirección completa (protocolo, dominio y ruta). Se usa principalmente para enlazar a sitios web externos. Ejemplo: <code>https://www.ejemplo.com/carpeta/pagina.html</code> [citation:1][citation:5].</li>
+        <li><strong>URL relativa</strong>: Es un "atajo" que especifica la ruta en relación con la ubicación del archivo actual. Se usa para enlazar páginas dentro del mismo sitio web. Ejemplo: <code>contacto.html</code> o <code>carpeta/documento.pdf</code> [citation:1][citation:5].</li>
+    </ul>
+
+    <h2>Ejemplo 1: Enlace a un sitio web externo</h2>
+    <p>Este enlace lleva al usuario a la página de Mozilla en una nueva pestaña gracias al atributo <code>target="_blank"</code> [citation:2][citation:10].</p>
+
+    <pre><code>&lt;a href="https://www.mozilla.org/es-ES/" target="_blank"&gt;Visitar el sitio web de Mozilla&lt;/a&gt;</code></pre>
+
+    <p><strong>Resultado:</strong> <a href="https://www.mozilla.org/es-ES/" target="_blank">Visitar el sitio web de Mozilla</a></p>
+
+    <h2>Ejemplo 2: Enlace a una sección dentro de la misma página</h2>
+    <p>Para crear un enlace a una parte específica de la misma página, primero se debe marcar el destino con un <code>id</code> y luego enlazarlo usando el símbolo <code>#</code> seguido del nombre del <code>id</code> [citation:1][citation:8].</p>
+
+    <p>Primero, marca el encabezado de destino:</p>
+    <pre><code>&lt;h3 id="seccion-contacto"&gt;Información de Contacto&lt;/h3&gt;</code></pre>
+
+    <p>Luego, crea el enlace que apunte a ese <code>id</code>:</p>
+    <pre><code>&lt;a href="#seccion-contacto"&gt;Ir a la información de contacto&lt;/a&gt;</code></pre>
+
+    <p><strong>Resultado:</strong> <a href="#seccion-contacto">Ir a la información de contacto</a> (Haz clic después de ver la sección de destino más abajo).</p>
+
+     <a href="index.html">Sabana HTML</a> 
+</body>
+</html>
